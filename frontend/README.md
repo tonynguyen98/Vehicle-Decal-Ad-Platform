@@ -1,4 +1,4 @@
-# Stic — Frontend
+# Frontend
 
 Next.js 14 (App Router) + TypeScript UI. Communicates with the backend via a Next.js rewrite proxy so all API calls stay on the same origin (`/api/*` → `http://localhost:4000/api/*`).
 

@@ -1,4 +1,4 @@
-# Stic — Backend
+# Backend
 
 Node.js + Express REST API. Serves all business logic and persists data to a local SQLite file via `sql.js`.
 

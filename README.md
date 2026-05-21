@@ -1,11 +1,11 @@
-# Stic — Vehicle Decal Ad Platform
+# Vehicle Decal Ad Platform
 
-Stic connects **advertisers** who want their brand on the road with **drivers** who earn by displaying decal campaigns on their vehicles. Advertisers create campaigns with budgets and geofenced zones, drivers browse and opt in, and an admin team manages the full platform.
+This platform connects **advertisers** who want their brand on the road with **drivers** who earn by displaying decal campaigns on their vehicles. Advertisers create campaigns with budgets and geofenced zones, drivers browse and opt in, and an admin team manages the full platform.
 
 ## Repository Structure
 
 ```
-Stic/
+Ad Platform/
 ├── backend/        # Node.js + Express REST API (port 4000)
 ├── frontend/       # Next.js 14 app (port 3000)
 └── data/
