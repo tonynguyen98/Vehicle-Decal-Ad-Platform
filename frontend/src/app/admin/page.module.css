@@ -1,0 +1,175 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+/* h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 28px; } */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+
+.stat[data-accent="green"] {
+  border-color: color-mix(in srgb, var(--green) 30%, transparent);
+}
+.stat[data-accent="purple"] {
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.stat[data-accent="yellow"] {
+  border-color: color-mix(in srgb, var(--yellow) 30%, transparent);
+}
+
+.statVal {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.statLabel {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+}
+.tabs button {
+  background: none;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 6px 6px 0 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: all 0.15s;
+}
+.tabs button:hover {
+  color: var(--text);
+}
+.tabs button.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+.loading {
+  color: var(--muted);
+  text-align: center;
+  padding: 60px;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+  overflow: hidden;
+}
+
+.theadCamp,
+.theadUser {
+  padding: 10px 16px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  background: var(--surface2);
+  display: grid;
+  gap: 16px;
+}
+.theadCamp {
+  grid-template-columns: 2fr 1.5fr 1fr 2fr 1fr 0.5fr;
+}
+.theadUser {
+  grid-template-columns: 2fr 1.5fr 1fr 2fr;
+}
+
+.trowCamp,
+.trowUser {
+  padding: 14px 16px;
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition: background 0.15s;
+  display: grid;
+  gap: 16px;
+  align-items: center;
+}
+.trowCamp {
+  grid-template-columns: 2fr 1.5fr 1fr 2fr 1fr 0.5fr;
+}
+.trowUser {
+  grid-template-columns: 2fr 1.5fr 1fr 2fr;
+  cursor: default;
+}
+.trowCamp:hover,
+.trowUser:hover {
+  background: var(--surface2);
+}
+
+.campName {
+  font-weight: 600;
+}
+.mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+.count {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+.active {
+  background: color-mix(in srgb, var(--green) 15%, transparent);
+  color: var(--green);
+}
+.completed,
+.expired {
+  background: color-mix(in srgb, var(--muted) 15%, transparent);
+  color: var(--muted);
+}
+.paused {
+  background: color-mix(in srgb, var(--yellow) 15%, transparent);
+  color: var(--yellow);
+}
+.driver {
+  background: color-mix(in srgb, var(--green) 15%, transparent);
+  color: var(--green);
+}
+.advertiser {
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  color: var(--accent);
+}
+.admin {
+  background: color-mix(in srgb, var(--yellow) 15%, transparent);
+  color: var(--yellow);
+}
